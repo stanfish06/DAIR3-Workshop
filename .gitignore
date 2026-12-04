@@ -63,6 +63,10 @@ resources/unit_7/FOO/knowledge/
 rubber.cache
 
 ## Build tool directories for auxiliary files
+# latexmk -auxdir (flake.nix)
+build/
+# nix build output
+result
 # latexrun
 latex.out/
 
